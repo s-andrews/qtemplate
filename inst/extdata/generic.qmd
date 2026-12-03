@@ -11,6 +11,9 @@ format:
     code-fold: {{codefold}}
     df-print: paged
     page-layout: full
+    include-after-body:
+      text: |
+        <script src="https://raw.githubusercontent.com/s-andrews/qtemplate/refs/heads/main/inst/extdata/table-download.js"></script>
     grid:
       body-width: 2000px
       sidebar-width: 0px
